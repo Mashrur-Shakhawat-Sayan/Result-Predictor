@@ -1,1 +1,112 @@
-<h1>Welcome to the home page</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Performance Predictor</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .card {
+            max-width: 850px;
+            background: #ffffff;
+            border: 2px solid #e63946;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 40px rgba(230, 57, 70, 0.15);
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e63946;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #e63946;
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            background: #e63946;
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #b71c1c;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="badge">Machine Learning Project</div>
+
+            <h1>Student Performance Predictor</h1>
+
+            <p>
+                This project is an end-to-end machine learning web application that predicts
+                a student's mathematics score based on academic and background information.
+            </p>
+
+            <p>
+                The system uses inputs such as gender, race or ethnicity, parental education,
+                lunch type, test preparation status, reading score, and writing score to generate
+                a predicted math score.
+            </p>
+
+            <p>
+                It demonstrates the complete machine learning workflow, including data preprocessing,
+                model training, prediction pipeline, and Flask-based web deployment.
+            </p>
+
+            <a href="/predictdata" class="button">Check Your Score</a>
+
+            <div class="footer">
+                Built with Python, Machine Learning, and Flask
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
